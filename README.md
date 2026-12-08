@@ -1,4 +1,4 @@
-# SOL Lowest Price — 24h Call
+# sol-lowest-20261208
 
 One-line prediction of Solana's lowest USD price in the next 24 hours,
 written by `main.py` to `/output/entry.txt`.
